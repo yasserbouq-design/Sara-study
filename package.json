@@ -1,0 +1,14 @@
+{
+  "name": "for-sara-pomodoro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "For Sara 💜 — a Pomodoro study timer Yasser built for Sara during exam week.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "dependencies": {}
+}
